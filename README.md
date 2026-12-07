@@ -11,6 +11,9 @@ Software, Equipo 1.
 
 ## Instalación local (S0-22)
 
+> **Para el equipo:** la guía paso a paso, con requisitos, comandos listos para copiar, cuentas de prueba y
+> problemas comunes, está en [`Instrucciones.md`](Instrucciones.md).
+
 Objetivo: cualquier integrante levanta el sistema en menos de 30 minutos siguiendo estos pasos.
 
 ### Atajo: equipo nuevo con Windows (dos comandos)
